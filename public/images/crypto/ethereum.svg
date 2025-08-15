@@ -1,0 +1,21 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ethGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#627EEA"/>
+      <stop offset="100%" stop-color="#8A9CF1"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Фон -->
+  <circle cx="32" cy="32" r="32" fill="url(#ethGradient)" filter="url(#shadow)"/>
+  
+  <!-- Символ Ethereum Ξ -->
+  <text x="32" y="42" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="24" font-weight="bold">Ξ</text>
+  
+  <!-- Дополнительные элементы -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="white" stroke-width="1" opacity="0.3"/>
+  <circle cx="32" cy="32" r="20" fill="none" stroke="white" stroke-width="0.5" opacity="0.2"/>
+</svg> 
